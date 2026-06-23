@@ -10,9 +10,21 @@
 
 以下為 LINE Bot 實際操作畫面。
 
+<!-- prettier-ignore -->
 | 最近上映查詢 | 電影名稱搜尋 | 熱門電影查詢 | Quick Reply 按鈕 |
 |---|---|---|---|
 | <img src="./assets/demo-now-playing.png" width="210" alt="最近上映查詢畫面"> | <img src="./assets/demo-search-slam-dunk.png" width="210" alt="搜尋灌籃高手畫面"> | <img src="./assets/demo-popular.png" width="210" alt="熱門電影查詢畫面"> | <img src="./assets/demo-quick-reply.png" width="210" alt="Quick Reply 按鈕畫面"> |
+
+## 立即體驗（加入好友）
+
+你可以透過掃描下方 QR Code 或搜尋 LINE ID，將「揪影 Bot」加入好友進行體驗：
+
+<img src="./assets/line-qrcode.png" width="180" alt="LINE QR Code">
+
+LINE ID：@603emjco
+
+**提醒：** 本專案部署於 Render 免費方案，若系統閒置一段時間會自動進入休眠。
+第一次傳送訊息時，Bot 可能需要等待約 30 ~ 50 秒進行喚醒，請耐心稍候。
 
 ## 功能介紹
 
@@ -42,7 +54,6 @@
 
 或點選 Quick Reply 按鈕：🆕 最近上映
 
-
 ### 搜尋電影
 
 依照使用者輸入的電影名稱搜尋電影。
@@ -68,7 +79,6 @@
 ```
 
 或點選 Quick Reply 按鈕：📝 使用說明
-
 
 ## 回覆內容
 
